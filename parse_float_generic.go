@@ -10,11 +10,11 @@ import (
 	"math/bits"
 	"sync"
 
-	"github.com/mshafiee/fastparse/internal/classifier"
-	"github.com/mshafiee/fastparse/internal/conversion"
-	"github.com/mshafiee/fastparse/internal/eisel_lemire"
-	"github.com/mshafiee/fastparse/internal/fsa"
-	"github.com/mshafiee/fastparse/internal/validation"
+	"github.com/astrology-labs/fastparse/internal/classifier"
+	"github.com/astrology-labs/fastparse/internal/conversion"
+	"github.com/astrology-labs/fastparse/internal/eisel_lemire"
+	"github.com/astrology-labs/fastparse/internal/fsa"
+	"github.com/astrology-labs/fastparse/internal/validation"
 )
 
 const maxSignificantDigits = 19

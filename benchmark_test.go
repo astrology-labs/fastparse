@@ -8,7 +8,7 @@ import (
 	"strconv"
 	"testing"
 
-	"github.com/mshafiee/fastparse"
+	"github.com/astrology-labs/fastparse"
 )
 
 // Float formatting benchmarks

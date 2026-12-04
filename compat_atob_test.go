@@ -8,7 +8,7 @@ import (
 	"bytes"
 	"testing"
 
-	. "github.com/mshafiee/fastparse"
+	. "github.com/astrology-labs/fastparse"
 )
 
 type atobTest struct {

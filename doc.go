@@ -64,7 +64,7 @@
 //
 // To use fastparse as a replacement for strconv, simply change your import:
 //
-//	import strconv "github.com/mshafiee/fastparse"
+//	import strconv "github.com/astrology-labs/fastparse"
 //
 // All function calls, error handling, and behavior remain identical to strconv.
 //

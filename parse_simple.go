@@ -9,7 +9,7 @@ package fastparse
 import (
 	"math"
 
-	"github.com/mshafiee/fastparse/internal/eisel_lemire"
+	"github.com/astrology-labs/fastparse/internal/eisel_lemire"
 )
 
 // parseSimpleFast is the pure Go fallback for non-optimized architectures.

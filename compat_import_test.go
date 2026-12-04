@@ -5,7 +5,7 @@
 
 package fastparse_test
 
-import . "github.com/mshafiee/fastparse"
+import . "github.com/astrology-labs/fastparse"
 
 var (
 	baseError    = BaseError

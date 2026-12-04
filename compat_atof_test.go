@@ -11,7 +11,7 @@ import (
 	"sync"
 	"testing"
 
-	. "github.com/mshafiee/fastparse"
+	. "github.com/astrology-labs/fastparse"
 )
 
 type atofTest struct {
