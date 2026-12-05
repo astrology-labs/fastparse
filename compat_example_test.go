@@ -9,7 +9,7 @@ import (
 	"fmt"
 	"log"
 
-	strconv "github.com/mshafiee/fastparse"
+	strconv "github.com/astrology-labs/fastparse"
 )
 
 func ExampleAppendBool() {

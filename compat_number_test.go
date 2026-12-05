@@ -16,7 +16,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/mshafiee/fastparse"
+	"github.com/astrology-labs/fastparse"
 )
 
 func TestAppendBoolNumber(t *testing.T) {

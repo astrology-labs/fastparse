@@ -1,6 +1,6 @@
 # FastParse
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/mshafiee/fastparse.svg)](https://pkg.go.dev/github.com/mshafiee/fastparse)
+[![Go Reference](https://pkg.go.dev/badge/github.com/astrology-labs/fastparse.svg)](https://pkg.go.dev/github.com/astrology-labs/fastparse)
 [![Go Version](https://img.shields.io/badge/go-1.24+-blue.svg)](https://go.dev/dl/)
 [![License](https://img.shields.io/badge/license-BSD--3--Clause-blue.svg)](LICENSE)
 
@@ -70,7 +70,7 @@ FastParse delivers **up to 2.4X faster performance** compared to the standard li
 ## Installation
 
 ```bash
-go get github.com/mshafiee/fastparse
+go get github.com/astrology-labs/fastparse
 ```
 
 ## Usage
@@ -80,7 +80,7 @@ go get github.com/mshafiee/fastparse
 FastParse is a complete drop-in replacement for `strconv`:
 
 ```go
-import strconv "github.com/mshafiee/fastparse"
+import strconv "github.com/astrology-labs/fastparse"
 
 // All strconv functions work exactly the same
 f, err := strconv.ParseFloat("123.456", 64)
@@ -93,7 +93,7 @@ s := strconv.FormatFloat(3.14159, 'f', 2, 64)
 Or use it alongside strconv:
 
 ```go
-import "github.com/mshafiee/fastparse"
+import "github.com/astrology-labs/fastparse"
 
 // Parsing
 f, err := fastparse.ParseFloat("123.456", 64)

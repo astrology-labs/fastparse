@@ -9,7 +9,7 @@ package fastparse
 import (
 	"math"
 
-	"github.com/mshafiee/fastparse/internal/eisel_lemire"
+	"github.com/astrology-labs/fastparse/internal/eisel_lemire"
 )
 
 // minEiselLemireExp defines the minimum base-10 exponent for which we attempt

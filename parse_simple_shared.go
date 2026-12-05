@@ -7,7 +7,7 @@ package fastparse
 import (
 	"math"
 
-	"github.com/mshafiee/fastparse/internal/eisel_lemire"
+	"github.com/astrology-labs/fastparse/internal/eisel_lemire"
 )
 
 // parseSimpleFastPureGo is the pure Go implementation that can be called

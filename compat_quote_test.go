@@ -9,7 +9,7 @@ import (
 	"testing"
 	"unicode"
 
-	"github.com/mshafiee/fastparse"
+	"github.com/astrology-labs/fastparse"
 )
 
 // Verify that our IsPrint agrees with unicode.IsPrint.

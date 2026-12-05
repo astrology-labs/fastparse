@@ -5,7 +5,7 @@
 package fastparse
 
 import (
-	"github.com/mshafiee/fastparse/internal/fsa"
+	"github.com/astrology-labs/fastparse/internal/fsa"
 )
 
 // parseIntGeneric parses a base-10 integer of the specified bitSize (32 or 64).

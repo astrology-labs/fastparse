@@ -140,7 +140,7 @@ make fuzz-long  # Longer duration
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/mshafiee/fastparse.git
+git clone https://github.com/astrology-labs/fastparse.git
 cd fastparse
 
 # 2. Install development tools

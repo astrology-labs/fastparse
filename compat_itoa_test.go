@@ -7,7 +7,7 @@ package fastparse_test
 import (
 	"testing"
 
-	. "github.com/mshafiee/fastparse"
+	. "github.com/astrology-labs/fastparse"
 )
 
 type itob64Test struct {

@@ -11,7 +11,7 @@ import (
 	"strings"
 	"testing"
 
-	strconv "github.com/mshafiee/fastparse"
+	strconv "github.com/astrology-labs/fastparse"
 )
 
 func pow2(i int) float64 {

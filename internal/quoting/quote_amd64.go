@@ -7,7 +7,7 @@
 package quoting
 
 import (
-	"github.com/mshafiee/fastparse"
+	"github.com/astrology-labs/fastparse"
 )
 
 // hasASM indicates whether assembly implementation is available

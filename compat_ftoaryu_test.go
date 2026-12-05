@@ -9,7 +9,7 @@ import (
 	"math"
 	"testing"
 
-	. "github.com/mshafiee/fastparse"
+	. "github.com/astrology-labs/fastparse"
 )
 
 func TestStdlibMulByLog2Log10(t *testing.T) {

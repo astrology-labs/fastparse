@@ -8,7 +8,7 @@ import (
 	"math"
 	"math/big"
 
-	"github.com/mshafiee/fastparse/internal/intformat"
+	"github.com/astrology-labs/fastparse/internal/intformat"
 )
 
 // Format formats a float64 according to the specified format and precision.

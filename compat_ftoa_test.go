@@ -9,7 +9,7 @@ import (
 	"math/rand"
 	"testing"
 
-	. "github.com/mshafiee/fastparse"
+	. "github.com/astrology-labs/fastparse"
 )
 
 type ftoaTest struct {

@@ -1,4 +1,4 @@
-module github.com/mshafiee/fastparse
+module github.com/astrology-labs/fastparse
 
 go 1.24.0
 

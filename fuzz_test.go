@@ -9,7 +9,7 @@ import (
 	"strconv"
 	"testing"
 
-	"github.com/mshafiee/fastparse"
+	"github.com/astrology-labs/fastparse"
 )
 
 // Fuzz tests to ensure correctness against strconv

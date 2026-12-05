@@ -8,7 +8,7 @@ package fastparse_test
 import (
 	"testing"
 
-	. "github.com/mshafiee/fastparse"
+	. "github.com/astrology-labs/fastparse"
 )
 
 func TestStdlibFormatComplex(t *testing.T) {
